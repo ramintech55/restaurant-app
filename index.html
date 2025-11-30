@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        .home {
+            position: relative;
+        }
+        .home::before {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: linear-gradient(to top, #0e0e0e, transparent);
+            height: 2rem;
+        }
+        .footer {
+            margin-top: 0rem;
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <a href="index.html"><img src="https://images.unsplash.com/vector-1738924083921-c43e3f18958b?q=80&w=2360&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"></a>
+        <nav class="navbar">
+            <a href="index.html" class="active">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="products.html">Products</a>
+            <a href="about.html">About</a>
+            <a href="review.html">Review</a>
+            <a href="contact.html">Contact</a>
+            <a href="blog.html">Blog</a>
+        </nav>
+        <div class="buttons">
+            <button class="searchBtn"><i class="fa-solid fa-magnifying-glass"></i></button>
+            <button class="shopBtn"><i class="fa-solid fa-cart-shopping"></i></button>
+            <button class="bar"><i class="fas fa-bars"></i></button>
+        </div>
+        <div class="searchBar">
+            <input type="text" id="searchInput" placeholder="Axtar..."><i class="fas fa-search"></i>
+        </div>
+    </header>
+
+    <section class="home" id="home">
+        <div class="text">
+            <h1 class="h1">EXPRESS HOME <hr> DELIVERY</h1>
+            <p>Lorem Ipsum Dolor Sit Amet Consectetur Adipisicing Elit. Laboriosam Quos Repellendus Aliquam Quam Aperiam Quas?</p>
+            <a href="contact.html" class="btn">Order Now</a>
+        </div>
+    </section>
+
+    <div class="shopping">
+        <div class="cart">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=2080&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="food">
+            <p><span>Cart Item 01</span><br><span class="cartPrice">$15.99/-</span></p>
+            <button class="cartBtn"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart">
+            <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?q=80&w=1965&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&w=500&h=500&fit=crop" alt="food">
+            <p><span>Cart Item 02</span><br><span class="cartPrice">$19.99/-</span></p>
+            <button class="cartBtn"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart">
+            <img src="https://plus.unsplash.com/premium_photo-1663858367001-89e5c92d1e0e?q=80&w=2030&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&w=500&h=500&fit=crop" alt="food">
+            <p><span>Cart Item 03</span><br><span class="cartPrice">$11.99/-</span></p>
+            <button class="cartBtn"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart">
+            <img src="https://plus.unsplash.com/premium_photo-1675252369719-dd52bc69c3df?q=80&w=1974&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&w=500&h=500&fit=crop" alt="food">
+            <p><span>Cart Item 04</span><br><span class="cartPrice">$21.99/-</span></p>
+            <button class="cartBtn"><i class="fas fa-times"></i></button>
+        </div>
+        <button class="cart-check-btn">Checkout Now</button>
+    </div>
+
+    <section class="footer">
+        <div class="search">
+            <input type="search" placeholder="Search...">
+            <button class="search-button">Search</button>
+        </div>
+        <div class="social">
+            <a href="#" class="social-box"><i class="fab fa-facebook"></i></a>
+            <a href="#" class="social-box"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-box"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-box"><i class="fab fa-linkedin"></i></a>
+            <a href="#" class="social-box"><i class="fab fa-pinterest"></i></a>
+        </div>
+
+        <div class="links">
+            <a href="index.html" class="active2">Home</a>
+            <a href="restaurant.html">Full Site</a>
+            <a href="contact.html">Sign Up</a>
+            <a href="#">Login</a>
+            <a href="#">Creator</a>
+        </div>
+
+        <h3>Created by <span>Ramin Valiyev</span> | all rights reserved</h3>
+    </section>
+    <script src="script.js"></script>
+</body>
+</html>
